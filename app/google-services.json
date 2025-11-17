@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "251473895582",
+    "project_id": "proyecto-aa97e",
+    "storage_bucket": "proyecto-aa97e.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:251473895582:android:4d4181c2fb5d1ce306db8f",
+        "android_client_info": {
+          "package_name": "com.stomas.proyectofirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5nc4dw4AmCwY2qQVexYv6luv8T4Z3uD8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
